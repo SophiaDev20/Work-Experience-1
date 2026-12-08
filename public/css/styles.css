@@ -755,53 +755,19 @@ img {
   padding-top: 24px;
 }
 
-@media (max-width: 768px) {
-  h1 {
-    font-size: 40px;
-  }
 
-  h2 {
-    font-size: 30px;
-  }
-
-  .section {
-    padding: 64px 0;
-  }
-
-  .feature-row {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    margin-bottom: 64px;
-  }
-
-  .feature-row--reverse .feature-media {
-    order: 0;
-  }
-
-  .card-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .contact-layout {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
 
 /* Responsive styles */
 
 @media (max-width: 1082px) {
-  h1 {
+  
+  .site-header--home h1 {
     font-size: 42px;
   }
 }
 
 @media (max-width: 928px) {
-  h1 {
+   .site-header--home h1 {
     font-size: 36px;
   }
 
@@ -819,30 +785,43 @@ img {
     margin-left: 0;
   }
 
-  .hero-image {
+    .site-header--home .btn {
+    max-width: 100%;
+    white-space: normal;
+    margin-bottom: 8px;
+    padding: 10px 12px;
+  }
+
+   .site-header--home .logo-mark {
+    width: 36px;
+    height: 36px;
+    margin-top: 8px;
+  }
+
+ .hero-image {
     flex-direction: column-reverse;
   }
 
-  .hero-media {
+ .hero-media {
     width: 100%;
     max-width: 500px;
   }
 
-  .hero-inner {
+ .hero-inner {
     flex-direction: column-reverse;
   }
 }
 
 @media (max-width: 768px) {
-  h1 {
+  .site-header--home h1 {
     font-size: 36px;
   }
 
-  h2 {
+  .site-header--home h2 {
     font-size: 30px;
   }
 
-  .section {
+  .site-header--home .section {
     padding: 64px 0;
   }
 
@@ -877,13 +856,13 @@ img {
     padding: 10px 12px;
   }
 
-  .site-header {
+  .site-header--home {
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
   }
 
-  .site-header .nav-links {
+  .site-header--home .nav-links {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -891,10 +870,6 @@ img {
     width: 100%;
     min-width: 0;
     margin-top: 8px;
-    font-size: 16px;
-  }
-
-  .btn {
     font-size: 16px;
   }
 
@@ -937,7 +912,7 @@ img {
     font-size: 16px;
   }
 
-  .feature-row {
+ .feature-row {
     grid-template-columns: 1fr;
     gap: 32px;
     margin-bottom: 64px;
@@ -952,29 +927,33 @@ img {
     grid-template-columns: repeat(1, 1fr);
     gap: 28px;
   }
-  .card-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .contact-layout {
+  
+  .site-header--home .contact-layout {
     grid-template-columns: 1fr;
     gap: 40px;
   }
 
-  .footer-grid {
+ .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+.card-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 480px) {
-  h1 {
+  .site-header--home h1 {
     font-size: 34px;
   }
 
-  .site-header--home .container {
+  .site-header--home {
+    display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
+     justify-content: center;
+    gap: 8px 12px;
   }
 
   .site-header--home nav {
@@ -982,26 +961,19 @@ img {
     min-width: 0;
   }
 
-  .site-header--home .nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 12px;
-  }
-
   .site-header--home .logo-mark {
     width: 36px;
     height: 36px;
     margin-top: 4px;
   }
 
-  .site-header--home .btn {
+  .site-header--home {
     max-width: 100%;
     white-space: normal;
     padding: 10px 12px;
   }
 
-  .nav-links {
+  .site-header--home .nav-links {
     flex-wrap: wrap;
     gap: 8px 12px;
   }
@@ -1016,22 +988,22 @@ img {
     grid-template-columns: 1fr;
   }
 
-  .playbook-grid {
+  .site-header--home .playbook-grid {
     grid-template-columns: 1fr;
   }
 
-  .cta-body {
+   .site-header--home .cta-body {
     padding: 32px 24px;
   }
 
-  .footer-grid {
-    grid-template-columns: 1fr;
+.footer-grid {
+    grid-template-columns: 1fr 1fr;
   }
 }
 
 @media (max-width: 375px) {
-  h1 {
-    font-size: 26px;
+   .site-header--home h1 {
+    font-size: 22px;
   }
   .site-header--home .logo-mark {
     width: 36px;
@@ -1043,5 +1015,13 @@ img {
     display: block;
     max-width: 100%;
     height: auto;
+  }
+
+ .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+ .card-grid {
+    grid-template-columns: 1fr;
   }
 }
