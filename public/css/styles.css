@@ -983,6 +983,11 @@ img {
     padding: 64px 0;
   }
 
+  .contact-layout {
+    display: flex;
+    flex-direction: column;
+  }
+
   .card-grid {
     grid-template-columns: 1fr;
   }
@@ -1018,6 +1023,11 @@ img {
     display: block;
     max-width: 100%;
     height: auto;
+  }
+
+  .contact-layout {
+    display: flex;
+    flex-direction: column;
   }
 
   .section {
