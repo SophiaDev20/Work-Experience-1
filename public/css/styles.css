@@ -798,10 +798,6 @@ img {
     margin-top: 8px;
   }
 
- .hero-image {
-    flex-direction: column-reverse;
-  }
-
  .hero-media {
     width: 100%;
     max-width: 500px;
@@ -836,13 +832,6 @@ img {
     min-width: 0;
   }
 
-  .site-header--home .nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 12px;
-  }
-
   .site-header--home .logo-mark {
     width: 36px;
     height: 36px;
@@ -874,7 +863,6 @@ img {
   }
 
   .hero-inner,
-  .hero-content,
   .hero-media {
     min-width: 0;
     max-width: 100%;
@@ -895,11 +883,6 @@ img {
     display: block;
     max-width: 100%;
     height: auto;
-  }
-
-  .hero-content {
-    width: 100%;
-    min-width: 0;
   }
 
   .hero-actions {
@@ -928,7 +911,7 @@ img {
     gap: 28px;
   }
   
-  .site-header--home .contact-layout {
+  .contact-layout {
     grid-template-columns: 1fr;
     gap: 40px;
   }
@@ -983,11 +966,6 @@ img {
     padding: 64px 0;
   }
 
-  .contact-layout {
-    display: flex;
-    flex-direction: column;
-  }
-
   .card-grid {
     grid-template-columns: 1fr;
   }
@@ -996,12 +974,8 @@ img {
     padding: 32px 24px;
   }
 
-  .site-header--home .playbook-grid {
+ .playbook-grid {
     grid-template-columns: 1fr;
-  }
-
-   .site-header--home .cta-body {
-    padding: 32px 24px;
   }
 
 .footer-grid {
@@ -1023,11 +997,6 @@ img {
     display: block;
     max-width: 100%;
     height: auto;
-  }
-
-  .contact-layout {
-    display: flex;
-    flex-direction: column;
   }
 
   .section {
