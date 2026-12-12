@@ -74,6 +74,11 @@ img {
   max-width: 100%;
 }
 
+.hp-wrap {
+  position: absolute;
+  left: -9999px;
+}
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
