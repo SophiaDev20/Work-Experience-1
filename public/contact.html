@@ -62,7 +62,8 @@
 
             <label for="message">How can we help?</label>
             <textarea id="message" name="message" required></textarea>
-
+            
+            <!--Honeypot field-->
             <div class="hp-wrap" aria-hidden="true">
               <label for="website">Website</label>
               <input
@@ -72,6 +73,7 @@
                 autocomplete="off"
                 tabindex="-1"
               />
+              <input type="hidden" id="timingField" name="timingField">
             </div>
 
             <button class="btn" type="submit">Send message</button>
