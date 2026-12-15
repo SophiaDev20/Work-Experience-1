@@ -2,6 +2,7 @@ const path = require('path');
 const express = require('express');
 const { sendToSupport } = require('./support');
 
+
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -18,8 +19,18 @@ app.post('/contact', (req, res) => {
     return res.status(400).json({ ok: false, error: 'Please fill in your name, email and message.' });
   }
 
+  // Read the timestamp submitted by the hidden form field.
+  const submittedAt = Number(req.body.timingField);
+  const elapsed = Date.now() - submittedAt;
+
+  // Treat missing or invalid timestamps as too fast, too.
+  if (!Number.isFinite(submittedAt) || elapsed < 3000) {
+    return res.json({ ok: true }); // Don't call sendToSupport
+  }
+
   sendToSupport({ name, email, message });
   res.json({ ok: true });
+
 });
 
 

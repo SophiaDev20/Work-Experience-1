@@ -15,6 +15,9 @@ form.addEventListener('submit', async (event) => {
 
   const data = Object.fromEntries(new FormData(form));
 
+console.log(data); // Check the fields in DevTools → Console
+return;            // Temporary: stops before fetch sends anything
+
   try {
     const response = await fetch('/contact', {
       method: 'POST',
