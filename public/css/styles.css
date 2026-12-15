@@ -1,5 +1,19 @@
 /* Calico Media marketing site */
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/Inter-Regular.woff2') format('woff2'),
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/Inter-Bold.woff2') format('woff2'),
+}
+
 :root {
   --ink: #1f1a17;
   --ink-soft: #5b524c;
@@ -415,7 +429,7 @@ img {
 
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 28px;
 }
 
@@ -755,6 +769,7 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1082px) {
 
 
 /* Responsive styles */
@@ -767,6 +782,7 @@ img {
 }
 
 @media (max-width: 928px) {
+  h1 {
     h1 {
     font-size: 36px;
   }
@@ -785,6 +801,12 @@ img {
     margin-left: 0;
   }
 
+   .site-header--home .logo-mark {
+    width: 36px;
+    height: 36px;
+    margin-top: 4px;
+  }
+
     .site-header--home .btn {
     max-width: 100%;
     white-space: normal;
@@ -792,6 +814,11 @@ img {
     padding: 10px 12px;
   }
 
+  .hero-image {
+    flex-direction: column-reverse;
+  }
+
+  .hero-media {
    .site-header--home .logo-mark {
     width: 36px;
     height: 36px;
@@ -803,6 +830,7 @@ img {
     max-width: 500px;
   }
 
+  .hero-inner {
  .hero-inner {
     flex-direction: column-reverse;
   }
@@ -810,7 +838,7 @@ img {
 
 @media (max-width: 768px) {
   h1 {
-    font-size: 40px;
+    font-size: 36px;
   }
 
    h2 {
@@ -832,6 +860,13 @@ img {
     min-width: 0;
   }
 
+  .site-header--home .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 12px;
+  }
+
   .site-header--home .logo-mark {
     width: 36px;
     height: 36px;
@@ -845,12 +880,14 @@ img {
     padding: 10px 12px;
   }
 
+  .site-header {
   .site-header--home {
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
   }
 
+  .site-header .nav-links {
   .site-header--home .nav-links {
     display: flex;
     flex-wrap: wrap;
@@ -862,6 +899,12 @@ img {
     font-size: 16px;
   }
 
+  .btn {
+    font-size: 16px;
+  }
+
+  .hero-inner,
+  .hero-content,
   .hero-inner,
   .hero-media {
     min-width: 0;
@@ -885,6 +928,11 @@ img {
     height: auto;
   }
 
+  .hero-content {
+    width: 100%;
+    min-width: 0;
+  }
+
   .hero-actions {
     flex-direction: column;
     align-items: center;
@@ -895,6 +943,7 @@ img {
     font-size: 16px;
   }
 
+  .feature-row {
  .feature-row {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -905,6 +954,10 @@ img {
     order: 0;
   }
 
+ 
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
   .playbook-grid {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
@@ -930,6 +983,10 @@ img {
     font-size: 34px;
   }
 
+  .site-header--home .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
   .site-header--home {
     display: flex;
     flex-wrap: wrap;
@@ -945,12 +1002,26 @@ img {
     min-width: 0;
   }
 
+  .site-header--home .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 12px;
+  }
+
   .site-header--home .logo-mark {
     width: 36px;
     height: 36px;
     margin-top: 4px;
   }
 
+  .site-header--home .btn {
+    max-width: 100%;
+    white-space: normal;
+    padding: 10px 12px;
+  }
+
+  .nav-links {
   .site-header--home .nav-links {
     flex-wrap: wrap;
     gap: 8px 12px;
@@ -969,6 +1040,8 @@ img {
   .card-grid {
     grid-template-columns: 1fr;
   }
+
+  
 
   .cta-body {
     padding: 32px 24px;
@@ -1009,5 +1082,22 @@ img {
 
  .card-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 375px) {
+  h1 {
+    font-size: 26px;
+  }
+  .site-header--home .logo-mark {
+    width: 36px;
+    height: 36px;
+    margin-top: 4px;
+  }
+
+  .hero-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
   }
 }
