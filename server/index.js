@@ -14,10 +14,16 @@ app.post('/contact', (req, res) => {
   const name = (req.body.name || '').trim();
   const email = (req.body.email || '').trim();
   const message = (req.body.message || '').trim();
+  const website = (req.body.website || '').trim();
 
   if (!name || !email || !message) {
     return res.status(400).json({ ok: false, error: 'Please fill in your name, email and message.' });
   }
+
+  if (website) {
+  console.log('Honeypot submission dropped');
+  return res.json({ ok: true });
+}
 
   // Read the timestamp submitted by the hidden form field.
   const submittedAt = Number(req.body.timingField);
@@ -27,6 +33,8 @@ app.post('/contact', (req, res) => {
   if (!Number.isFinite(submittedAt) || elapsed < 3000) {
     return res.json({ ok: true }); // Don't call sendToSupport
   }
+
+  console.log('sendToSupport reached');
 
   sendToSupport({ name, email, message });
   res.json({ ok: true });
