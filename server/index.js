@@ -35,9 +35,9 @@ app.post('/contact', (req, res) => {
    console.log({ submittedAt, elapsed });
 
   // Treat missing or invalid timestamps as too fast, too.
-  if (!Number.isFinite(submittedAt) || elapsed < 3000) {
-    return res.json({ ok: true }); // Don't call sendToSupport
-  }
+  if (!submittedAt || !Number.isFinite(submittedAt) || elapsed < 3000) {
+  return res.json({ ok: true });
+}
 
   console.log('sendToSupport reached');
 

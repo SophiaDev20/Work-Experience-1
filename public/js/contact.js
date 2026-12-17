@@ -30,6 +30,8 @@ console.log(data); // Check the fields in DevTools → Console
     }
 
     form.reset();
+    timingField.value = Date.now();
+
     statusEl.textContent = "Thanks, we'll be in touch within one business day.";
     statusEl.classList.add('form-status--success');
   } catch (error) {
