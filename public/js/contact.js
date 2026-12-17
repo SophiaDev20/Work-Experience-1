@@ -4,7 +4,6 @@ const honeyPot = document.querySelector('#website');
 const timingField = document.querySelector("#timingField");
 timingField.value = Date.now();
 
-
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
