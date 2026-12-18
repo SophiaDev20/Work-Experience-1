@@ -1,5 +1,8 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
+const honeyPot = document.querySelector('#website');
+const timingField = document.querySelector("#timingField");
+timingField.value = Date.now();
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
@@ -10,6 +13,9 @@ form.addEventListener('submit', async (event) => {
   statusEl.className = 'form-status';
 
   const data = Object.fromEntries(new FormData(form));
+
+console.log(data); // Check the fields in DevTools → Console
+//return;            // Temporary: stops before fetch sends anything
 
   try {
     const response = await fetch('/contact', {
@@ -24,6 +30,8 @@ form.addEventListener('submit', async (event) => {
     }
 
     form.reset();
+    timingField.value = Date.now();
+
     statusEl.textContent = "Thanks, we'll be in touch within one business day.";
     statusEl.classList.add('form-status--success');
   } catch (error) {
